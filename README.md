@@ -178,7 +178,7 @@ $ sudo apt-get install more_ideas
 <br/><br/>
 
 <!--YEAR_PROGRESS_START-->
-⏳ **Year Progress:** `{████████████████████████─}` **99.79%** as on ⏰ **31-Dec-2026**
+⏳ **Year Progress:** `{─────────────────────────}` **0.07%** as on ⏰ **01-Jan-2027**
 <!--YEAR_PROGRESS_END-->
 
 <br/>
